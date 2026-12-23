@@ -1,0 +1,1086 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>业务自助下单刷平台_自助下单平台官网_24小时自动化订单处理</title>
+<meta name="description" content="业务自助下单刷平台是企业自动化接单与订单处理服务官网，支持多品类自助下单、实时进度追踪与数据看板，助力提升运营效率。">
+<meta name="keywords" content="业务自助下单刷平台,自助下单平台,自动化订单处理,订单管理系统">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="业务自助下单刷平台_自助下单平台官网_24小时自动化订单处理">
+<meta property="og:description" content="业务自助下单刷平台面向企业提供自助下单、自动派单、进度追踪与数据分析一体化服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.zizhuxiadan.example/">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#163aa8;
+  --brand-light:#e8eefc;
+  --accent:#12a67f;
+  --accent-light:#e3f7f1;
+  --warn:#d97706;
+  --ink:#182034;
+  --ink-2:#414c66;
+  --ink-3:#6c7691;
+  --line:#dde3ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,32,52,.08);
+  --shadow-lg:0 14px 44px rgba(24,32,52,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px}
+h2{font-size:clamp(1.45rem,2.6vw,2.05rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.32rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.72rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.06rem;color:var(--ink);letter-spacing:.3px;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#3f7bff);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,79,216,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.9rem;font-weight:700;padding:.5rem .8rem;border-radius:10px;cursor:pointer;
+}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links li{list-style:none}
+.nav-links a{
+  display:block;padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.2s;
+}
+.nav-links a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f2563 0%,#1f4fd8 52%,#2f6ef0 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.8rem,6vw,4.8rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:620px;max-height:620px;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);color:#fff;margin-bottom:.7rem}
+.hero h1 span{color:#a9c8ff;display:inline-block}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dbe6ff;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0 1.6rem}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.24rem .7rem;border-radius:999px;font-size:.83rem;color:#eaf1ff;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  background:var(--brand);color:#fff;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(31,79,216,.32)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.btn-light{background:#fff;color:var(--brand-dark)}
+.btn-light:hover{background:#eef3ff;box-shadow:0 10px 22px rgba(0,0,0,.2)}
+.btn-accent{background:var(--accent)}
+.btn-accent:hover{box-shadow:0 10px 22px rgba(18,166,127,.35)}
+
+/* console card */
+.console{
+  background:#fff;color:var(--ink);border-radius:18px;padding:1.1rem 1.15rem 1.2rem;
+  box-shadow:0 24px 60px rgba(8,20,60,.34);border:1px solid rgba(255,255,255,.6);
+}
+.console-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:.7rem}
+.console-head strong{font-size:.95rem}
+.dot-live{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.78rem;color:var(--accent);
+  font-weight:700;background:var(--accent-light);padding:.16rem .55rem;border-radius:999px;
+}
+.dot-live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+.console-row{
+  display:flex;justify-content:space-between;align-items:center;gap:.6rem;
+  padding:.55rem .2rem;border-bottom:1px dashed var(--line);font-size:.88rem;
+}
+.console-row:last-of-type{border-bottom:none}
+.console-row span:first-child{color:var(--ink-3)}
+.console-row b{color:var(--ink);font-variant-numeric:tabular-nums}
+.bar{height:7px;border-radius:999px;background:var(--brand-light);overflow:hidden;margin-top:.5rem}
+.bar > i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand),#4f8cff);border-radius:999px;transition:width 1s ease}
+.console-foot{margin-top:.85rem;font-size:.8rem;color:var(--ink-3)}
+
+/* ===== Stats strip ===== */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0}
+.stat{text-align:center;padding:.5rem}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);font-variant-numeric:tabular-nums}
+.stat span{font-size:.86rem;color:var(--ink-3)}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.sec-head{max-width:56em;margin-bottom:1.6rem}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-light);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head p{color:var(--ink-2)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* feature grid */
+.f-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.f-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden;
+}
+.f-card::before{
+  content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--brand);transition:width .3s;
+}
+.f-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c7d5f7}
+.f-card:hover::before{width:100%}
+.f-ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:.8rem;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.1rem;font-weight:800;
+}
+.f-card h3{margin-bottom:.35rem;font-size:1.06rem}
+.f-card p{color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step-num{
+  counter-increment:step;font-size:.78rem;font-weight:800;color:#fff;background:var(--brand);
+  width:26px;height:26px;border-radius:50%;display:grid;place-items:center;margin-bottom:.7rem;
+}
+.step-num::after{content:counter(step)}
+.step h3{font-size:1rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* filter + list */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .4rem .35rem .9rem;flex:1 1 240px;min-width:200px;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;font-size:.92rem;flex:1;color:var(--ink);
+  font-family:inherit;padding:.25rem 0;
+}
+.search-box input::placeholder{color:var(--ink-3)}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .95rem;
+  font-size:.85rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.32rem .85rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--ink-3);margin-bottom:.9rem}
+.case-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.case:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.case-thumb{aspect-ratio:16/9;background:var(--brand-light);overflow:hidden}
+.case-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.case:hover .case-thumb img{transform:scale(1.06)}
+.case-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.case-meta{display:flex;gap:.5rem;align-items:center;font-size:.78rem;color:var(--ink-3);margin-bottom:.4rem}
+.tag{
+  background:var(--accent-light);color:#0b7a5e;font-weight:700;padding:.1rem .55rem;border-radius:999px;font-size:.75rem;
+}
+.case h3{font-size:1.06rem;margin-bottom:.35rem}
+.case p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.case-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.3rem .8rem;font-size:.82rem;font-weight:700;
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.act.liked{background:#ffeef0;border-color:#ffc9d1;color:#c31f3c}
+.act.saved{background:#eef3ff;border-color:#c3d4ff;color:var(--brand-dark)}
+.act.copied{background:var(--accent-light);border-color:#b6e8d8;color:#0b7a5e}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* pricing */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;align-items:stretch}
+.plan{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.5rem 1.35rem;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:.2s;
+}
+.plan:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.plan.featured{border:2px solid var(--brand);position:relative;box-shadow:0 16px 40px rgba(31,79,216,.2)}
+.plan.featured::after{
+  content:"推荐";position:absolute;top:-13px;right:1.2rem;background:var(--brand);color:#fff;
+  font-size:.75rem;font-weight:800;padding:.18rem .7rem;border-radius:999px;
+}
+.plan h3{margin-bottom:.2rem}
+.plan .price{font-size:2rem;font-weight:800;color:var(--brand-dark);font-variant-numeric:tabular-nums}
+.plan .price small{font-size:.85rem;color:var(--ink-3);font-weight:600}
+.plan ul{list-style:none;padding:0;margin:1rem 0 1.3rem;display:grid;gap:.45rem}
+.plan li{font-size:.92rem;color:var(--ink-2);padding-left:1.5rem;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.plan .btn{width:100%;margin-top:auto}
+
+/* FAQ */
+.faq{max-width:64rem;margin-inline:auto;display:grid;gap:.75rem}
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.qa[open]{border-color:#c7d5f7;box-shadow:var(--shadow)}
+details.qa summary{
+  cursor:pointer;list-style:none;padding:1rem 3rem 1rem 1.15rem;font-weight:700;font-size:.98rem;
+  position:relative;color:var(--ink);
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.25rem;color:var(--brand);font-weight:800;transition:transform .2s;
+}
+details.qa[open] summary::after{content:"–";transform:translateY(-50%)}
+details.qa .qa-body{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+details.qa .qa-body p:last-child{margin-bottom:0}
+
+/* about / two column */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.two-col img{border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.75rem .9rem;box-shadow:var(--shadow);
+}
+.about-list b{color:var(--brand-dark)}
+.about-list em{
+  font-style:normal;flex:0 0 26px;height:26px;border-radius:8px;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(130deg,#163aa8,#1f4fd8 60%,#2f6ef0);
+  color:#fff;border-radius:20px;padding:clamp(1.7rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+  box-shadow:0 20px 50px rgba(22,58,168,.3);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#dbe6ff;margin:0}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+
+/* footer */
+.site-footer{background:#101731;color:#b9c3dd;padding:2.6rem 0 1.4rem;margin-top:1.5rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+.site-footer a{color:#b9c3dd;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:none}
+.foot-brand p{font-size:.9rem;max-width:26em;color:#96a2c0}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem}
+.foot-brand .logo:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8592b1;
+}
+.socials{display:flex;gap:.5rem}
+.socials a{
+  width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.09);display:grid;place-items:center;
+  font-size:.78rem;color:#dbe6ff;transition:.2s;
+}
+.socials a:hover{background:var(--brand);color:#fff;text-decoration:none}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#101731;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 32px rgba(8,16,40,.35);opacity:0;pointer-events:none;transition:.25s;z-index:100;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(10,18,42,.55);display:none;place-items:center;z-index:110;padding:1.2rem;
+}
+.modal-back.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem 1.4rem 1.4rem;
+  box-shadow:0 24px 60px rgba(8,16,40,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal-close{
+  float:right;border:none;background:var(--bg);color:var(--ink-2);width:32px;height:32px;
+  border-radius:50%;font-size:1.05rem;cursor:pointer;line-height:1;margin:-.3rem -.3rem .5rem 0;
+}
+.modal-close:hover{background:var(--brand-light);color:var(--brand-dark)}
+.form-row{display:grid;gap:.6rem;margin-top:.8rem}
+.form-row input,.form-row select,.form-row textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:#fbfcff;
+}
+.form-row textarea{min-height:88px;resize:vertical}
+.form-row label{font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 10px 26px rgba(31,79,216,.4);z-index:90;transition:.2s;
+}
+.to-top.show{display:grid;place-items:center}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-2px)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .f-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .price-grid{grid-template-columns:1fr;max-width:560px;margin-inline:auto}
+  .two-col{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1rem 1rem;display:none;
+    box-shadow:0 16px 30px rgba(24,32,52,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem}
+  .case-list{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:.4rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.5rem 1.2rem;border-radius:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav-bar" aria-label="主导航">
+      <a class="logo" href="#top" aria-label="业务自助下单刷平台首页">
+        <span class="logo-mark" aria-hidden="true">自</span>
+        业务自助下单刷平台
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#advantage" class="nav-link">平台优势</a></li>
+        <li><a href="#flow" class="nav-link">下单流程</a></li>
+        <li><a href="#scenarios" class="nav-link">应用场景</a></li>
+        <li><a href="#plans" class="nav-link">服务方案</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#contact" class="nav-link">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>业务自助下单刷平台<br><span>让订单自动流转，让运营回归增长</span></h1>
+        <p class="hero-lead">业务自助下单刷平台围绕自助下单、自动派单、进度可视与数据复盘四个环节，为企业与团队提供稳定可查的订单处理能力。用户从选择服务、填写参数到提交成功只需数分钟，后续接单、执行、交付与对账全程在线完成。</p>
+        <ul class="hero-tags">
+          <li>自助下单</li>
+          <li>自动派单</li>
+          <li>进度追踪</li>
+          <li>数据看板</li>
+          <li>对账结算</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-light" href="#scenarios">查看应用场景</a>
+          <a class="btn btn-ghost" href="#contact">预约方案演示</a>
+        </div>
+      </div>
+      <aside class="console" aria-label="平台运行状态示例">
+        <div class="console-head">
+          <strong>订单处理控制台</strong>
+          <span class="dot-live">实时运行</span>
+        </div>
+        <div class="console-row"><span>今日自助订单量</span><b id="statOrder">3,482</b></div>
+        <div class="console-row"><span>自动派单成功率</span><b>99.4%</b></div>
+        <div class="console-row"><span>平均响应时长</span><b>18 秒</b></div>
+        <div class="console-row"><span>在线服务通道</span><b>12 条</b></div>
+        <p style="font-size:.84rem;color:var(--ink-3);margin:.8rem 0 .2rem">队列处理进度</p>
+        <div class="bar" role="img" aria-label="订单队列处理进度约八成"><i id="queueBar"></i></div>
+        <p class="console-foot">示例数据，仅用于展示业务自助下单刷平台的运行形态。</p>
+      </aside>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台数据概览">
+    <div class="wrap">
+      <div class="stats-grid">
+        <div class="stat"><b>24 小时</b><span>自助下单不间断</span></div>
+        <div class="stat"><b>6 大类</b><span>可配置订单类型</span></div>
+        <div class="stat"><b>99.4%</b><span>自动派单成功率</span></div>
+        <div class="stat"><b>300+</b><span>服务团队在用</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="advantage">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">平台优势</span>
+        <h2>为什么选择业务自助下单刷平台</h2>
+        <p>传统订单处理依赖人工逐条登记、口头确认与表格对账，环节越多越容易丢失信息。业务自助下单刷平台把下单入口、规则校验、执行调度与结果回传串成一条完整链路，让每一次提交都有记录、每一步流转都有时间戳、每一笔结算都有依据。</p>
+      </div>
+      <div class="f-grid">
+        <article class="f-card">
+          <div class="f-ico" aria-hidden="true">单</div>
+          <h3>全程自助下单</h3>
+          <p>服务类型、数量、执行周期、备注要求均在页面上选定，系统自动校验参数并即时生成订单编号，减少反复沟通成本，新手也能独立完成提交。</p>
+        </article>
+        <article class="f-card">
+          <div class="f-ico" aria-hidden="true">派</div>
+          <h3>规则化自动派单</h3>
+          <p>按品类、区域、产能与优先级配置派单规则，订单进入系统后自动匹配执行通道，异常订单进入人工复核队列，减少等待与漏单。</p>
+        </article>
+        <article class="f-card">
+          <div class="f-ico" aria-hidden="true">踪</div>
+          <h3>进度实时可追踪</h3>
+          <p>每个订单都有独立的进度页，从已提交、处理中到已完成逐段展示，支持查看操作日志与结果凭证，随时掌握真实状态。</p>
+        </article>
+        <article class="f-card">
+          <div class="f-ico" aria-hidden="true">数</div>
+          <h3>数据看板与复盘</h3>
+          <p>按日、周、月汇总订单量、完成率、平均耗时与异常原因分布，帮助团队发现瓶颈环节，把经验沉淀为可执行的优化建议。</p>
+        </article>
+        <article class="f-card">
+          <div class="f-ico" aria-hidden="true">结</div>
+          <h3>对账结算清晰</h3>
+          <p>订单明细与费用自动汇总，支持按项目、按周期导出对账表，金额构成一目了然，避免手工核算带来的差异与争议。</p>
+        </article>
+        <article class="f-card">
+          <div class="f-ico" aria-hidden="true">稳</div>
+          <h3>稳定架构与权限</h3>
+          <p>多副本部署与自动重试机制保障高峰期可用性，账号分级授权，操作留痕可追溯，敏感信息按最小权限原则隔离。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">下单流程</span>
+        <h2>四步完成一次自助下单</h2>
+        <p>业务自助下单刷平台把复杂的订单流转拆成四个清晰动作，每一步都有明确的输入与反馈，团队协作时也能快速对齐。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="step-num" aria-hidden="true"></div>
+          <h3>选择服务与规格</h3>
+          <p>在下单页面挑选所需服务品类，确定数量、时长与交付标准，系统同步显示对应规则与预计完成时间。</p>
+        </article>
+        <article class="step">
+          <div class="step-num" aria-hidden="true"></div>
+          <h3>填写参数并校验</h3>
+          <p>录入项目名称、关联账号、备注说明等必要信息，平台即时校验字段完整度与格式，避免提交后返工。</p>
+        </article>
+        <article class="step">
+          <div class="step-num" aria-hidden="true"></div>
+          <h3>确认提交生成订单</h3>
+          <p>核对价格与交付时间后提交，系统生成唯一订单号并推送至执行队列，页面立即返回受理结果。</p>
+        </article>
+        <article class="step">
+          <div class="step-num" aria-hidden="true"></div>
+          <h3>追踪进度与收货</h3>
+          <p>在订单详情页查看处理进度与日志，完成后领取结果凭证，明细自动进入对账记录，无需另行登记。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenarios">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">应用场景</span>
+        <h2>不同业务形态下的自助下单实践</h2>
+        <p>下方整理了业务自助下单刷平台在常见场景中的使用方式与效果记录，可先通过搜索或标签筛选快速定位关注的方向，再点击卡片查看要点。</p>
+      </div>
+
+      <div class="toolbar">
+        <form class="search-box" id="searchForm" role="search" aria-label="搜索场景">
+          <input type="search" id="searchInput" placeholder="搜索场景、关键词或团队类型" aria-label="输入关键词搜索">
+          <button type="submit">搜索</button>
+        </form>
+        <div class="chips" id="chipGroup" role="group" aria-label="标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="电商" aria-pressed="false">电商运营</button>
+          <button class="chip" data-tag="服务" aria-pressed="false">服务团队</button>
+          <button class="chip" data-tag="内容" aria-pressed="false">内容团队</button>
+          <button class="chip" data-tag="客服" aria-pressed="false">客服中心</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 个场景，已显示全部。</p>
+
+      <div class="case-list" id="caseList">
+        <article class="case" data-tag="电商" data-keywords="电商 店铺 订单 高峰期 自动派单">
+          <div class="case-thumb">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=70" alt="电商运营团队使用业务自助下单刷平台处理高峰订单" loading="lazy" width="900" height="506">
+          </div>
+          <div class="case-body">
+            <div class="case-meta"><span class="tag">电商运营</span><span>日均订单 1200+</span></div>
+            <h3>大促期间的店铺订单集中处理</h3>
+            <p>大促当天咨询量与下单量同时上涨，运营成员通过业务自助下单刷平台自行提交服务需求，系统按规则自动派单至对应执行通道，需求积压明显减少，交付时间更可控。</p>
+            <div class="case-actions">
+              <button class="act act-like" type="button">👍 点赞 <span class="num">128</span></button>
+              <button class="act act-save" type="button">☆ 收藏</button>
+              <button class="act act-copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="服务" data-keywords="服务团队 派单 排期 协作 看板">
+          <div class="case-thumb">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=70" alt="服务团队借助自助下单平台进行订单排期协作" loading="lazy" width="900" height="506">
+          </div>
+          <div class="case-body">
+            <div class="case-meta"><span class="tag">服务团队</span><span>协作成员 40 人</span></div>
+            <h3>多小组排期与自动派单</h3>
+            <p>团队把常规服务需求统一收口到自助下单入口，按地域与产能设置派单优先级，成员在同一个看板上确认任务，跨组转交时不再依赖聊天记录回溯。</p>
+            <div class="case-actions">
+              <button class="act act-like" type="button">👍 点赞 <span class="num">86</span></button>
+              <button class="act act-save" type="button">☆ 收藏</button>
+              <button class="act act-copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="内容" data-keywords="内容团队 投稿 素材 审核 自助下单">
+          <div class="case-thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="内容团队通过业务自助下单刷平台提交素材需求" loading="lazy" width="900" height="506">
+          </div>
+          <div class="case-body">
+            <div class="case-meta"><span class="tag">内容团队</span><span>月度需求 300 条</span></div>
+            <h3>素材需求的自助提交与验收</h3>
+            <p>编辑与设计之间的需求往来改为线上自助下单，规格、尺寸与文案要求结构化填写，交付后可直接在订单页验收，修改意见附带时间记录，复盘效率更高。</p>
+            <div class="case-actions">
+              <button class="act act-like" type="button">👍 点赞 <span class="num">74</span></button>
+              <button class="act act-save" type="button">☆ 收藏</button>
+              <button class="act act-copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="客服" data-keywords="客服中心 工单 响应 自助下单 自动化">
+          <div class="case-thumb">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=70" alt="客服中心使用业务自助下单刷平台处理工单与响应请求" loading="lazy" width="900" height="506">
+          </div>
+          <div class="case-body">
+            <div class="case-meta"><span class="tag">客服中心</span><span>响应时长下降 42%</span></div>
+            <h3>工单受理与响应提速</h3>
+            <p>客服把标准化的服务请求引导至自助下单入口，用户自行填写问题类型与凭证信息，系统自动分派到对应坐席组，首次响应时间显著缩短。</p>
+            <div class="case-actions">
+              <button class="act act-like" type="button">👍 点赞 <span class="num">152</span></button>
+              <button class="act act-save" type="button">☆ 收藏</button>
+              <button class="act act-copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="电商" data-keywords="电商 售后 对账 结算 自助下单">
+          <div class="case-thumb">
+            <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=900&q=70" alt="电商售后与对账场景中的自助下单平台账单视图" loading="lazy" width="900" height="506">
+          </div>
+          <div class="case-body">
+            <div class="case-meta"><span class="tag">电商运营</span><span>月度对账 1 次完成</span></div>
+            <h3>售后需求与费用对账一体化</h3>
+            <p>售后补发、退换与补偿类需求统一在线提交，费用明细自动汇总到账单页，运营与财务按同一份数据核对，减少跨部门确认环节。</p>
+            <div class="case-actions">
+              <button class="act act-like" type="button">👍 点赞 <span class="num">97</span></button>
+              <button class="act act-save" type="button">☆ 收藏</button>
+              <button class="act act-copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="服务" data-keywords="服务团队 数据看板 复盘 效率">
+          <div class="case-thumb">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="服务团队查看业务自助下单刷平台的数据看板进行复盘" loading="lazy" width="900" height="506">
+          </div>
+          <div class="case-body">
+            <div class="case-meta"><span class="tag">服务团队</span><span>周度复盘常态化</span></div>
+            <h3>用数据看板驱动周度复盘</h3>
+            <p>管理者每周查看订单完成率、平均耗时与异常分布，定位到具体通道后调整派单规则，一个月内整体交付周期缩短约两成。</p>
+            <div class="case-actions">
+              <button class="act act-like" type="button">👍 点赞 <span class="num">63</span></button>
+              <button class="act act-save" type="button">☆ 收藏</button>
+              <button class="act act-copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有找到匹配的场景，请尝试更换关键词或切换标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="plans">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">服务方案</span>
+        <h2>按团队规模选择合适的使用方式</h2>
+        <p>业务自助下单刷平台提供从试用到规模化协作的不同方案，均可按需调整订单通道数量与账号席位，费用透明、随时升级。</p>
+      </div>
+      <div class="price-grid">
+        <article class="plan">
+          <h3>体验版</h3>
+          <p class="price">0<small> 元 / 月</small></p>
+          <ul>
+            <li>1 个自助下单入口</li>
+            <li>每日 50 单额度</li>
+            <li>基础进度追踪</li>
+            <li>7 天订单记录保存</li>
+            <li>邮件工单支持</li>
+          </ul>
+          <button class="btn btn-ghost" type="button" style="background:var(--brand-light);border-color:var(--line);color:var(--brand-dark)" data-plan="体验版">免费试用</button>
+        </article>
+        <article class="plan featured">
+          <h3>团队版</h3>
+          <p class="price">299<small> 元 / 月</small></p>
+          <ul>
+            <li>5 个自助下单入口</li>
+            <li>每日 1500 单额度</li>
+            <li>规则化自动派单</li>
+            <li>数据看板与导出台账</li>
+            <li>账号分级授权</li>
+            <li>专属对接顾问</li>
+          </ul>
+          <button class="btn" type="button" data-plan="团队版">咨询团队版</button>
+        </article>
+        <article class="plan">
+          <h3>企业版</h3>
+          <p class="price">面议</p>
+          <ul>
+            <li>不限自助下单入口</li>
+            <li>按需扩容订单通道</li>
+            <li>多项目组独立视图</li>
+            <li>对账结算与发票对接</li>
+            <li>专属实施与技术支持</li>
+          </ul>
+          <button class="btn btn-accent" type="button" data-plan="企业版">获取定制方案</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap two-col">
+      <div>
+        <span class="sec-kicker">关于平台</span>
+        <h2>把重复的接单工作交给系统</h2>
+        <p>业务自助下单刷平台的产品思路很直接：让需求方自己把信息填完整，让系统把该派发的订单派出去，让人只处理真正需要判断的例外。这样做的结果是，同一批运营人员可以在不增加人手的前提下承接更多订单。</p>
+        <p>平台目前已覆盖内容素材、服务工单、售后补发、数据整理等常见需求类型，并支持按团队习惯配置字段、规则与看板视图。所有订单在系统中留档，配合操作日志与权限控制，形成可追溯的处理链条。</p>
+        <ul class="about-list">
+          <li><em aria-hidden="true">1</em><span><b>配置灵活：</b>字段、流程与派单规则可随业务变化调整，无需重新开发入口。</span></li>
+          <li><em aria-hidden="true">2</em><span><b>数据可信：</b>进度、费用与结果均有记录，对账时可追溯至每一笔订单。</span></li>
+          <li><em aria-hidden="true">3</em><span><b>上手快速：</b>界面按提交习惯设计，新成员通常在一次培训后即可独立下单。</span></li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="业务自助下单刷平台团队在明亮办公区协作处理订单" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="sec-kicker">常见问题</span>
+        <h2>关于业务自助下单刷平台的疑问解答</h2>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>业务自助下单刷平台适合哪些团队使用？</summary>
+          <div class="qa-body"><p>适合订单来源多、重复性需求密集的团队，例如电商运营、服务交付、内容制作与客服中心。只要需求可以结构化描述并存在固定处理流程，就可以通过自助下单入口统一收口。</p></div>
+        </details>
+        <details class="qa">
+          <summary>自助下单后，订单是如何被分配的？</summary>
+          <div class="qa-body"><p>系统会根据服务品类、区域、执行方产能与优先级规则自动匹配通道。遇到信息不完整或规则无法覆盖的订单，会自动转入人工复核队列，由负责人确认后再继续流转。</p></div>
+        </details>
+        <details class="qa">
+          <summary>平台如何保证订单进度真实可查？</summary>
+          <div class="qa-body"><p>每个订单都有独立详情页，记录提交时间、状态变更、操作日志与结果凭证。进度数据由处理环节实时回写，不依赖人工汇报，因此团队内部看到的进度一致。</p></div>
+        </details>
+        <details class="qa">
+          <summary>费用与对账资料可以导出吗？</summary>
+          <div class="qa-body"><p>可以。账单页支持按项目、时间区间导出订单明细与费用汇总，字段包含订单号、服务类型、数量、单价与完成状态，方便与财务核对并归档。</p></div>
+        </details>
+        <details class="qa">
+          <summary>从体验到正式使用需要多久？</summary>
+          <div class="qa-body"><p>体验版注册后即可创建下单入口。团队版与企业版通常由顾问协助完成字段、派单规则与账号权限配置，常规配置约在一个工作日内完成，之后即可开始试运行。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>让订单处理进入自助化节奏</h2>
+          <p>留下你的团队规模与主要需求类型，我们会在一个工作日内回电，说明业务自助下单刷平台的配置方式、上线步骤与费用构成。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" type="button" data-plan="演示预约">预约演示</button>
+          <button class="btn btn-ghost" type="button" data-plan="方案咨询">方案咨询</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">自</span>
+          业务自助下单刷平台
+        </a>
+        <p>业务自助下单刷平台为企业提供自助下单、自动派单、进度追踪与对账结算的一体化订单处理能力，帮助团队把重复工作交给系统。</p>
+        <div class="socials" aria-label="社交媒体入口">
+          <a href="#contact" aria-label="官方微博">微</a>
+          <a href="#contact" aria-label="官方公众号">公</a>
+          <a href="#contact" aria-label="官方知乎">知</a>
+          <a href="#contact" aria-label="官方视频号">视</a>
+        </div>
+      </div>
+      <div>
+        <h4>产品能力</h4>
+        <ul>
+          <li><a href="#advantage">自助下单入口</a></li>
+          <li><a href="#flow">自动派单规则</a></li>
+          <li><a href="#advantage">进度与日志追踪</a></li>
+          <li><a href="#plans">数据看板</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>解决方案</h4>
+        <ul>
+          <li><a href="#scenarios">电商运营场景</a></li>
+          <li><a href="#scenarios">服务团队排期</a></li>
+          <li><a href="#scenarios">内容需求管理</a></li>
+          <li><a href="#scenarios">客服工单受理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持与帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#plans">服务方案对比</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 业务自助下单刷平台 版权所有</span>
+      <span>自助下单 · 自动派单 · 进度可视 · 清晰对账</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">预约方案演示</h3>
+    <p id="modalDesc">填写以下信息，我们会尽快与你联系，说明业务自助下单刷平台的配置与上线方式。</p>
+    <form class="form-row" id="leadForm">
+      <label for="fName">团队或姓名</label>
+      <input id="fName" name="name" type="text" placeholder="例如：华东运营团队 张先生" required>
+      <label for="fContact">联系方式</label>
+      <input id="fContact" name="contact" type="text" placeholder="手机号或工作邮箱" required>
+      <label for="fNeed">主要需求</label>
+      <select id="fNeed" name="need">
+        <option>电商运营订单处理</option>
+        <option>服务团队排期与派单</option>
+        <option>内容素材需求管理</option>
+        <option>客服工单自助受理</option>
+        <option>其他需求</option>
+      </select>
+      <label for="fNote">补充说明</label>
+      <textarea id="fNote" name="note" placeholder="可简单描述日均订单量与期望上线时间"></textarea>
+      <button class="btn" type="submit">提交预约</button>
+    </form>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 数据滚动 */
+  var queueBar = document.getElementById('queueBar');
+  setTimeout(function(){ queueBar.style.width = '82%'; }, 400);
+  var statOrder = document.getElementById('statOrder');
+  var baseOrder = 3482;
+  setInterval(function(){
+    baseOrder += Math.floor(Math.random()*4) + 1;
+    statOrder.textContent = baseOrder.toLocaleString('zh-CN');
+  }, 4200);
+
+  /* 场景筛选 */
+  var cases = Array.prototype.slice.call(document.querySelectorAll('.case'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cases.forEach(function(c){
+      var tagOK = (currentTag === '全部') || (c.dataset.tag === currentTag);
+      var text = (c.textContent + ' ' + c.dataset.keywords + ' ' + c.dataset.tag).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var visible = tagOK && kwOK;
+      c.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    resultNote.textContent = kw || currentTag !== '全部'
+      ? '筛选结果：共显示 ' + shown + ' 个场景' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。'
+      : '共 ' + cases.length + ' 个场景，已显示全部。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(document.querySelectorAll('.case:not([style*="display: none"])').length === 0){
+      showToast('未找到匹配场景，可尝试其他关键词');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.getElementById('caseList').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('act-like')){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        num.textContent = n + 1;
+        showToast('已点赞该场景');
+      }
+    }else if(btn.classList.contains('act-save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    }else if(btn.classList.contains('act-copy')){
+      var link = location.href.split('#')[0] + '#scenarios';
+      var done = function(){
+        btn.classList.add('copied');
+        btn.textContent = '已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){
+          btn.classList.remove('copied');
+          btn.textContent = '复制链接';
+        }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* 弹窗 */
+  var modalBack = document.getElementById('modalBack');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var lastFocus = null;
+  function openModal(plan){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = plan === '方案咨询' || plan === '演示预约' ? '预约方案演示' : (plan + ' · 咨询登记');
+    modalDesc.textContent = '填写以下信息，我们会尽快与你联系，说明业务自助下单刷平台的配置与上线方式。';
+    modalBack.classList.add('show');
+    var first = document.getElementById('fName');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    modalBack.classList.remove('show');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll('[data-plan]').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(b.dataset.plan); });
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalBack.addEventListener('click', function(e){ if(e.target === modalBack) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modalBack.classList.contains('show')) closeModal(); });
+  document.getElementById('leadForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('提交成功，我们将在 1 个工作日内联系你');
+    e.target.reset();
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id], div.stats'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+    var pos = window.scrollY + 120, active = '';
+    sections.forEach(function(s){
+      if(s.id && s.offsetTop <= pos) active = s.id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + active);
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.zizhuxiadan.example/#website",
+      "url":"https://www.zizhuxiadan.example/",
+      "name":"业务自助下单刷平台",
+      "description":"业务自助下单刷平台为企业提供自助下单、自动派单、进度追踪与对账结算的一体化订单处理服务。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.zizhuxiadan.example/#org",
+      "name":"业务自助下单刷平台",
+      "url":"https://www.zizhuxiadan.example/",
+      "description":"业务自助下单刷平台专注自助下单与自动化订单处理场景，服务电商运营、服务团队、内容团队与客服中心。",
+      "foundingDate":"2019-06-01"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.zizhuxiadan.example/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"业务自助下单刷平台适合哪些团队使用？",
+          "acceptedAnswer":{"@type":"Answer","text":"适合订单来源多、重复性需求密集的团队，如电商运营、服务交付、内容制作与客服中心。"}
+        },
+        {
+          "@type":"Question",
+          "name":"自助下单后，订单是如何被分配的？",
+          "acceptedAnswer":{"@type":"Answer","text":"系统根据服务品类、区域、执行方产能与优先级规则自动匹配执行通道，异常订单转入人工复核队列。"}
+        },
+        {
+          "@type":"Question",
+          "name":"平台如何保证订单进度真实可查？",
+          "acceptedAnswer":{"@type":"Answer","text":"每个订单有独立详情页，记录提交时间、状态变更、操作日志与结果凭证，进度由处理环节实时回写。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
